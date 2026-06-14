@@ -1,16 +1,27 @@
-## Hi there 👋
+# Hola, soy Emanuel Atencia
 
-<!--
-**Emanuel2407/Emanuel2407** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Backend Developer Java enfocado en Spring Boot y arquitecturas basadas en microservicios.
 
-Here are some ideas to get you started:
+## Tecnologías
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Java
+- Spring Boot
+- Spring Security
+- Spring Cloud
+- JPA/Hibernate
+- JWT
+- Docker
+- MySQL
+
+## Proyecto destacado
+
+### Electrodostore
+
+Sistema de ventas basado en microservicios desarrollado con Java y Spring Boot.
+
+- API Gateway
+- Service Discovery
+- Seguridad JWT
+- Docker
+- APIs REST
+
